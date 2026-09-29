@@ -1,0 +1,6 @@
+{
+  "society_key": "DECOY_2099",
+  "lyla_signature": "Tk9PQiBEb24ndCBjaGVhdCAhISE=",
+  "lyla_override": "LYLA_928_FAKE",
+  "fallback_keys": ["ANOMALY_99", "GIZMO_BETA", "MIGUEL_ADMIN", "EARTH_2099_VIP"]
+}
