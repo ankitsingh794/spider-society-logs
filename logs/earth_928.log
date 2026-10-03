@@ -1,0 +1,120 @@
+[2026-10-08 00:00:00] AUDIT [E-928/sync] skipping deprecated legacy hook
+[2026-10-08 00:03:17] DEBUG [E-928/auth] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:06:34] DEBUG [E-928/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 00:09:51] DEBUG [E-928/worker] heartbeat ack latency=14ms
+[2026-10-08 00:12:08] AUDIT [E-928/cache] rotated ephemeral session salt
+[2026-10-08 00:15:25] WARN  [E-928/worker] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:18:42] INFO  [E-928/daemon] garbage collector freed 412 pages
+[2026-10-08 00:21:59] DEBUG [E-928/cache] heartbeat ack latency=14ms
+[2026-10-08 00:24:16] AUDIT [E-928/auth] garbage collector freed 412 pages
+[2026-10-08 00:27:33] AUDIT [E-928/worker] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 00:30:50] TRACE [E-928/cache] garbage collector freed 412 pages
+[2026-10-08 00:33:07] INFO  [E-928/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 01:36:24] INFO  [E-928/auth] rotated ephemeral session salt
+[2026-10-08 01:39:41] TRACE [E-928/worker] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 01:42:58] INFO  [E-928/daemon] rotated ephemeral session salt
+[2026-10-08 01:45:15] DEBUG [E-928/cache] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 01:48:32] DEBUG [E-928/sync] rotated ephemeral session salt
+[2026-10-08 01:51:49] AUDIT [E-928/auth] skipping deprecated legacy hook
+[2026-10-08 01:54:06] TRACE [E-928/daemon] skipping deprecated legacy hook
+[2026-10-08 01:57:23] INFO  [E-928/cache] skipping deprecated legacy hook
+[2026-10-08 01:00:40] WARN  [E-928/sync] rotated ephemeral session salt
+[2026-10-08 01:03:57] TRACE [E-928/cache] garbage collector freed 412 pages
+[2026-10-08 01:06:14] TRACE [E-928/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 01:09:31] DEBUG [E-928/worker] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:12:48] INFO  [E-928/auth] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:15:05] DEBUG [E-928/kernel] garbage collector freed 412 pages
+[2026-10-08 02:18:22] AUDIT [E-928/net] rotated ephemeral session salt
+[2026-10-08 02:21:39] WARN  [E-928/worker] rotated ephemeral session salt
+[2026-10-08 02:24:56] TRACE [E-928/kernel] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 02:27:13] TRACE [E-928/daemon] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:30:30] DEBUG [E-928/net] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 02:33:47] AUDIT [E-928/sync] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 02:36:04] AUDIT [E-928/worker] rotated ephemeral session salt
+[2026-10-08 02:39:21] TRACE [E-928/sync] garbage collector freed 412 pages
+[2026-10-08 02:42:38] DEBUG [E-928/cron] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 02:45:55] INFO  [E-928/auth] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 03:48:12] DEBUG [E-928/kernel] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 03:51:29] TRACE [E-928/auth] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 03:54:46] DEBUG [E-928/cron] rotated ephemeral session salt
+[2026-10-08 03:57:03] WARN  [E-928/cache] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 03:00:20] AUDIT [E-928/auth] skipping deprecated legacy hook
+[2026-10-08 03:03:37] AUDIT [E-928/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:06:54] TRACE [E-928/daemon] heartbeat ack latency=14ms
+[2026-10-08 03:09:11] INFO  [E-928/worker] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 03:12:28] TRACE [E-928/auth] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 03:15:45] DEBUG [E-928/daemon] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 03:18:02] INFO  [E-928/auth] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 03:21:19] WARN  [E-928/net] skipping deprecated legacy hook
+[2026-10-08 04:24:36] WARN  [E-928/auth] skipping deprecated legacy hook
+[2026-10-08 04:27:53] AUDIT [E-928/cache] heartbeat ack latency=14ms
+[2026-10-08 04:30:10] INFO  [E-928/cache] skipping deprecated legacy hook
+[2026-10-08 04:33:27] INFO  [E-928/cron] heartbeat ack latency=14ms
+[2026-10-08 04:36:44] WARN  [E-928/cache] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 04:39:01] WARN  [E-928/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 04:42:18] WARN  [E-928/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 04:45:35] DEBUG [E-928/cache] skipping deprecated legacy hook
+[2026-10-08 04:48:52] DEBUG [E-928/sync] skipping deprecated legacy hook
+[2026-10-08 04:51:09] DEBUG [E-928/auth] heartbeat ack latency=14ms
+[2026-10-08 04:54:26] AUDIT [E-928/kernel] skipping deprecated legacy hook
+[2026-10-08 04:57:43] WARN  [E-928/daemon] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:00:00] INFO  [E-928/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:03:17] AUDIT [E-928/cache] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:06:34] WARN  [E-928/kernel] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 05:09:51] DEBUG [E-928/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:12:08] WARN  [E-928/cache] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 05:15:25] DEBUG [E-928/daemon] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:18:42] INFO  [E-928/net] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 05:21:59] INFO  [E-928/auth] skipping deprecated legacy hook
+[2026-10-08 05:24:16] INFO  [E-928/sync] heartbeat ack latency=14ms
+[2026-10-08 05:27:33] DEBUG [E-928/cache] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 05:30:50] TRACE [E-928/cron] heartbeat ack latency=14ms
+[2026-10-08 05:33:07] AUDIT [E-928/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 06:36:24] TRACE [E-928/cron] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 06:39:41] INFO  [E-928/auth] rotated ephemeral session salt
+[2026-10-08 06:42:58] AUDIT [E-928/sync] heartbeat ack latency=14ms
+[2026-10-08 06:45:15] INFO  [E-928/cron] heartbeat ack latency=14ms
+[2026-10-08 06:48:32] AUDIT [E-928/cron] heartbeat ack latency=14ms
+[2026-10-08 06:51:49] TRACE [E-928/cron] rotated ephemeral session salt
+[2026-10-08 06:54:06] TRACE [E-928/worker] heartbeat ack latency=14ms
+[2026-10-08 06:57:23] TRACE [E-928/sync] skipping deprecated legacy hook
+[2026-10-08 06:00:40] AUDIT [E-928/net] heartbeat ack latency=14ms
+[2026-10-08 06:03:57] WARN  [E-928/daemon] garbage collector freed 412 pages
+[2026-10-08 06:06:14] TRACE [E-928/cache] skipping deprecated legacy hook
+[2026-10-08 06:09:31] WARN  [E-928/cache] rotated ephemeral session salt
+[2026-10-08 07:12:48] AUDIT [E-928/worker] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:15:05] WARN  [E-928/daemon] heartbeat ack latency=14ms
+[2026-10-08 07:18:22] AUDIT [E-928/cache] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 07:21:39] INFO  [E-928/auth] rotated ephemeral session salt
+[2026-10-08 07:24:56] AUDIT [E-928/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 07:27:13] INFO  [E-928/daemon] garbage collector freed 412 pages
+[2026-10-08 07:30:30] DEBUG [E-928/cache] rotated ephemeral session salt
+[2026-10-08 07:33:47] WARN  [E-928/daemon] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 07:36:04] INFO  [E-928/cache] rotated ephemeral session salt
+[2026-10-08 07:39:21] INFO  [E-928/net] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 07:42:38] INFO  [E-928/daemon] heartbeat ack latency=14ms
+[2026-10-08 07:45:55] DEBUG [E-928/net] heartbeat ack latency=14ms
+[2026-10-08 08:48:12] TRACE [E-928/net] rotated ephemeral session salt
+[2026-10-08 08:51:29] DEBUG [E-928/kernel] rotated ephemeral session salt
+[2026-10-08 08:54:46] WARN  [E-928/sync] rotated ephemeral session salt
+[2026-10-08 08:57:03] WARN  [E-928/kernel] rotated ephemeral session salt
+[2026-10-08 08:00:20] AUDIT [E-928/cron] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 08:03:37] AUDIT [E-928/kernel] skipping deprecated legacy hook
+[2026-10-08 08:06:54] WARN  [E-928/sync] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 08:09:11] DEBUG [E-928/cron] skipping deprecated legacy hook
+[2026-10-08 08:12:28] WARN  [E-928/cron] garbage collector freed 412 pages
+[2026-10-08 08:15:45] INFO  [E-928/kernel] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 08:18:02] AUDIT [E-928/daemon] retrying upstream socket 10.14.0.9:8443
+[2026-10-08 08:21:19] AUDIT [E-928/worker] garbage collector freed 412 pages
+[2026-10-08 09:24:36] INFO  [E-928/kernel] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:27:53] AUDIT [E-928/kernel] garbage collector freed 412 pages
+[2026-10-08 09:30:10] AUDIT [E-928/net] skipping deprecated legacy hook
+[2026-10-08 09:33:27] INFO  [E-928/net] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 09:36:44] DEBUG [E-928/net] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 09:39:01] WARN  [E-928/net] token_cache=Tk9PQiBEb24ndCBjaGVhdCAhISE= status=expired
+[2026-10-08 09:42:18] INFO  [E-928/daemon] decoy_blob=4268557b77917bb93919 [CRC_FAIL]
+[2026-10-08 09:45:35] AUDIT [E-928/cache] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 09:48:52] AUDIT [E-928/cache] heartbeat ack latency=14ms
+[2026-10-08 09:51:09] INFO  [E-928/kernel] checksum mismatch on chunk 544 -> fallback 4e4f4f4220446f6e
+[2026-10-08 09:54:26] TRACE [E-928/cron] rotated ephemeral session salt
+[2026-10-08 09:57:43] WARN  [E-928/sync] rotated ephemeral session salt
